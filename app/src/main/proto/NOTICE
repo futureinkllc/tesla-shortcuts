@@ -1,0 +1,3 @@
+The .proto files in this directory are copied unmodified from
+https://github.com/teslamotors/vehicle-command (pkg/protocol/protobuf),
+Copyright Tesla, Inc., licensed under the Apache License, Version 2.0.

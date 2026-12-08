@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.TeslaShortcuts" parent="android:Theme.Material.NoActionBar" />
+    <style name="Theme.Transparent" parent="android:Theme.Translucent.NoTitleBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>
